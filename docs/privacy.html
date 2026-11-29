@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 16px; color: #1d1d1f; background: #fff; }
+  h1, h2 { line-height: 1.25; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8ea; background: #121214; } a { color: #8ab4ff; } }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p>Last updated 28 November 2026.</p>
+
+<p>Auto-poster is a self-hosted tool. It posts videos that the account owner made to the account owner's own YouTube channel, Instagram account, TikTok account and Facebook Page. It runs in the owner's own GitHub repository. It has no users other than the owner, and no servers or databases of its own.</p>
+
+<h2>What it uses</h2>
+<ul>
+  <li>The sign-in tokens each app gives when the owner signs in. They are stored only as encrypted secrets in the owner's own GitHub repository.</li>
+  <li>The owner's account or Page name and id, used only to post to the right place.</li>
+  <li>The videos, titles and captions the owner puts in the queue.</li>
+</ul>
+<p>It does not collect information about anyone else. It does not sell or share data, use it for advertising, or track visitors to this page.</p>
+
+<h2 id="delete">Deleting your data</h2>
+<p>To remove everything the tool holds:</p>
+<ol>
+  <li>Delete the repository secrets whose names start with YOUTUBE_, INSTAGRAM_, FACEBOOK_, META_ or TIKTOK_. You find them in the repository on GitHub, under Settings, then Secrets and variables, then Actions.</li>
+  <li>Remove the app's access in each service: Facebook (Settings, then Business integrations), Instagram (Settings, then Apps and websites), TikTok (Settings, then Security, then Manage app permissions), and Google (myaccount.google.com, then Security, then Third-party connections).</li>
+  <li>To remove the posting history too, delete the repository's autopost-log branch.</li>
+</ol>
+<p>Once the secrets are deleted and access is removed, the tool holds no data.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/GraySun2/auto-poster/issues">github.com/GraySun2/auto-poster/issues</a>.</p>
+</body>
+</html>
